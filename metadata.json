@@ -1,0 +1,6 @@
+{
+  "name": "WortNest — 독일어 단어 학습 노트",
+  "description": "활용형만 입력해도 기본형과 뜻, 시제·격 변화, 유의어·반의어, 다른 품사, 예문, 확인 퀴즈까지 한 페이지에 정리해 주는 독일어 단어 학습장",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
