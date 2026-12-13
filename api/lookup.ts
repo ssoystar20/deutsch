@@ -1,5 +1,5 @@
 import type { IncomingMessage, ServerResponse } from 'node:http';
-import { lookupGermanWord } from '../server/lookupService';
+import { lookupGermanWord } from '../server/lookupService.js';
 
 interface VercelRequest extends IncomingMessage {
   body?: unknown;
